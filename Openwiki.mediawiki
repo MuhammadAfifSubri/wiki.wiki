@@ -2,4 +2,14 @@
 
 Openwiki merupakan pencarian maklumat tentang repository yang dibuat oleh Afif
 
-'''Sila Cari Cara Penyelesaian ataupun Cara Instalasi''' 
+'''Wiki Dibuat Untuk Mencari Cara Penyelesaian ataupun Cara Pemasangan''' 
+
+Anda boleh mencopy repository yang tertentu ke termux/linux/windows, yang pertama, anda mesti memuat turun git terlebih dahulu:
+
+ Pkg install git
+
+Kemudian Masukkan Git clone dan link Repository yang anda pilih, Contoh:
+
+ Git clone https://github.com/MuhammadAfifSubri/RepositoryYangAndaPilih
+
+
